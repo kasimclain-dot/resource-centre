@@ -1,6 +1,11 @@
 # ============================================================
 # Resource Centre System
 # ============================================================
+def print_header(message):
+    print("")
+    print("==============================================")
+    print(message)
+    print("==============================================")
 
 MENU_MIN = 0
 MENU_MAX = 5
@@ -43,10 +48,7 @@ def go():
     while choice != 0:
 
         if choice == 1:
-            print("")
-            print("==============================================")
-            print("Add an item")
-            print("==============================================")
+            print_header("Add an item")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -150,3 +152,4 @@ def go():
 
 
 go()
+
